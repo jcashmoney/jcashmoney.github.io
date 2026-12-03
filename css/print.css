@@ -1,0 +1,23 @@
+@charset "utf-8";
+
+/*
+   MoneyWise Print Styles
+   Filename: print.css
+*/
+
+html, body {
+    background-color: white;
+    color: black;
+}
+
+body > header nav, footer nav {
+    display: none;
+}
+
+iframe, #formButtons {
+    display: none;
+}
+
+article, fieldset {
+    page-break-inside: avoid;
+}

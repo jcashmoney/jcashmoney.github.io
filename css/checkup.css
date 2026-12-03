@@ -1,0 +1,223 @@
+@charset "utf-8";
+
+/*
+   MoneyWise Financial Checkup Styles
+   Filename: checkup.css
+*/
+
+/* fin ckp intro */
+
+#checkupIntro {
+    background-color: rgb(235, 250, 240);
+    padding: 35px;
+}
+
+#checkupIntro h1 {
+    font-size: 2.5em;
+}
+
+#checkupIntro p {
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* fin ckp forms */
+
+#checkupForm {
+    padding: 30px;
+    background-color: white;
+}
+
+#checkupForm h1 {
+    font-size: 2em;
+}
+
+#financialForm fieldset {
+    background-color: rgb(245, 248, 250);
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+#financialForm legend {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: rgb(25, 90, 65);
+}
+
+#financialForm p {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#financialForm label {
+    display: block;
+    margin: 12px 0;
+    font-size: 1em;
+}
+
+#financialForm input {
+    margin-right: 8px;
+}
+
+#nameBox, #phoneBox, #emailBox {
+    display: block;
+    padding: 10px;
+    width: 75%;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+#financialForm select {
+    display: block;
+    padding: 10px;
+    width: 75%;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+#financialForm textarea {
+    display: block;
+    width: 75%;
+    padding: 10px;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+/* buttons */
+
+#formButtons {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#formButtons button {
+    background-color: rgb(40, 125, 75);
+    color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 15px 25px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#formButtons button:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+/* fin aid cards */
+
+#checkupAdvice {
+    background-color: rgb(245, 248, 250);
+    padding: 30px;
+}
+
+#checkupAdvice h1 {
+    font-size: 2em;
+}
+
+#adviceCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#adviceCards article {
+    background-color: rgb(225, 245, 235);
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#adviceCards article h2 {
+    color: rgb(25, 90, 65);
+    font-size: 1.4em;
+}
+
+#adviceCards article p {
+    font-size: 1em;
+}
+
+/* closing */
+
+#checkupEnd {
+    background-color: rgb(235, 250, 240);
+    padding: 30px;
+    text-align: center;
+}
+
+#checkupEnd h2 {
+    font-size: 1.8em;
+}
+
+#checkupEnd a {
+    display: block;
+    background-color: rgb(40, 125, 75);
+    color: white;
+    padding: 15px;
+    width: 250px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#checkupEnd a:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+/* mobile layout */
+
+@media screen and (max-width: 640px) {
+
+    #checkupIntro {
+        padding: 20px;
+    }
+
+    #checkupIntro h1 {
+        font-size: 2em;
+    }
+
+    #checkupForm {
+        padding: 15px;
+    }
+
+    #financialForm fieldset {
+        padding: 15px;
+    }
+
+    #nameBox, #phoneBox, #emailBox {
+        width: 90%;
+    }
+
+    #financialForm select {
+        width: 90%;
+    }
+
+    #financialForm textarea {
+        width: 90%;
+    }
+
+    #formButtons {
+        flex-flow: column nowrap;
+    }
+
+    #checkupAdvice {
+        padding: 15px;
+    }
+
+    #adviceCards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #checkupEnd {
+        padding: 20px;
+    }
+
+    #checkupEnd a {
+        width: 80%;
+    }
+}

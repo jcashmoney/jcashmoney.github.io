@@ -1,0 +1,223 @@
+@charset "utf-8";
+
+/*
+   MoneyWise Home Page Styles
+   Filename: home.css
+*/
+
+/* hero */
+
+#hero {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    background-color: rgb(235, 250, 240);
+    padding: 35px;
+    border-bottom: 1px solid gray;
+}
+
+#heroText {
+    flex: 1 1 50%;
+    padding: 10px;
+}
+
+#heroText h1 {
+    font-size: 3em;
+    margin: 10px 0;
+}
+
+#heroText p {
+    font-size: 1.2em;
+}
+
+#heroText a {
+    display: block;
+    background-color: rgb(40, 125, 75);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 150px;
+    border-radius: 5px;
+}
+
+#heroText a:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+#heroImage {
+    flex: 1 1 50%;
+    padding: 10px;
+    margin: 0;
+}
+
+#heroImage img {
+    display: block;
+    width: 100%;
+}
+
+#heroImage figcaption {
+    text-align: center;
+    font-size: 0.9em;
+    color: rgb(40, 40, 40);
+    margin: 10px 0;
+}
+
+/* topics */
+
+#topics {
+    padding: 30px;
+    background-color: white;
+}
+
+#topics > h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+#topics > p {
+    margin: 10px 0 25px 0;
+}
+
+/* Topic Cards */
+
+#topicCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#topicCards article {
+    padding: 20px;
+    text-align: center;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+#topicCards article img {
+    width: 70px;
+}
+
+#topicCards article h2 {
+    font-size: 1.3em;
+}
+
+#topicCards article p {
+    font-size: 1em;
+}
+
+#topicCards article a {
+    display: block;
+    color: rgb(0, 75, 150);
+    font-weight: bold;
+    padding: 10px;
+}
+
+#topicCards article a:hover {
+    text-decoration: underline;
+}
+
+/* indv card colors */
+
+#budgetCard {
+    background-color: rgb(225, 240, 255);
+    border-color: rgb(100, 170, 240);
+}
+
+#savingCard {
+    background-color: rgb(225, 250, 230);
+    border-color: rgb(120, 195, 140);
+}
+
+#checkupCard {
+    background-color: rgb(255, 245, 215);
+    border-color: rgb(225, 185, 80);
+}
+
+/* finlit section */
+
+#literacy {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(235, 240, 245);
+    padding: 25px;
+    border-top: 1px solid gray;
+}
+
+#literacy h2 {
+    font-size: 1.4em;
+    margin: 5px 0;
+}
+
+#literacy p {
+    margin: 5px 0;
+}
+
+#literacy a {
+    display: block;
+    color: black;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+#literacy a:hover {
+    background-color: rgb(215, 225, 235);
+}
+
+/* mobile styleds */
+
+@media screen and (max-width: 640px) {
+
+    #hero {
+        flex-flow: column nowrap;
+        padding: 20px;
+    }
+
+    #heroText {
+        padding: 5px;
+    }
+
+    #heroText h1 {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    #heroText p {
+        font-size: 1em;
+    }
+
+    #heroText a {
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    #heroImage {
+        padding: 5px;
+    }
+
+    #topics {
+        padding: 15px;
+    }
+
+    #topics > h1 {
+        font-size: 1.6em;
+    }
+
+    #topicCards {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 10px;
+    }
+
+    #topicCards article {
+        padding: 15px;
+    }
+
+    #literacy {
+        flex-flow: column nowrap;
+        text-align: center;
+        padding: 15px;
+    }
+}

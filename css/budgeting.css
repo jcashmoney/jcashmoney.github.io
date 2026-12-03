@@ -1,0 +1,176 @@
+@charset "utf-8";
+
+/*
+   MoneyWise Budgeting Styles
+   Filename: budgeting.css
+*/
+
+/* intro */
+
+#budgetIntro {
+    background-color: rgb(235, 250, 240);
+    padding: 35px;
+}
+
+#budgetIntro h1 {
+    font-size: 2.5em;
+}
+
+#budgetIntro p {
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* b methods */
+
+#methods {
+    padding: 30px;
+}
+
+#methods h1 {
+    font-size: 2em;
+}
+
+#methodCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#methodCards article {
+    background-color: rgb(225, 240, 255);
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#methodCards article h2 {
+    font-size: 1.4em;
+    color: rgb(25, 90, 65);
+}
+
+/* table */
+
+#budgetTable {
+    background-color: rgb(245, 248, 250);
+    padding: 30px;
+}
+
+#budgetTable h1 {
+    font-size: 2em;
+}
+
+#tableArea {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: rgb(40, 125, 75);
+    color: white;
+}
+
+tbody tr:nth-of-type(even) {
+    background-color: rgb(235, 245, 240);
+}
+
+tfoot {
+    background-color: rgb(220, 235, 225);
+    font-weight: bold;
+}
+
+/* budget steps */
+
+#budgetSteps {
+    background-color: rgb(225, 240, 255);
+    padding: 30px;
+}
+
+#budgetSteps h2 {
+    font-size: 1.8em;
+    color: rgb(25, 90, 65);
+}
+
+#budgetSteps li {
+    margin: 10px 0;
+    line-height: 1.4em;
+}
+
+/* tips */
+
+#budgetTips {
+    background-color: rgb(235, 250, 240);
+    padding: 30px;
+    text-align: center;
+}
+
+#budgetTips h2 {
+    font-size: 1.8em;
+}
+
+#budgetTips a {
+    display: block;
+    background-color: rgb(40, 125, 75);
+    color: white;
+    padding: 15px;
+    width: 250px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#budgetTips a:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+/* mobile styles */
+
+@media screen and (max-width: 640px) {
+
+    #budgetIntro {
+        padding: 20px;
+    }
+
+    #budgetIntro h1 {
+        font-size: 2em;
+    }
+
+    #methodCards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #methods {
+        padding: 15px;
+    }
+
+    #budgetTable {
+        padding: 15px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    #budgetSteps {
+        padding: 20px;
+    }
+
+    #budgetTips {
+        padding: 20px;
+    }
+
+    #budgetTips a {
+        width: 80%;
+    }
+}

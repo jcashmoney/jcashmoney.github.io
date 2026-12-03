@@ -1,0 +1,97 @@
+@charset "utf-8";
+
+/*
+   MoneyWise About Me Styles
+   Filename: about.css
+*/
+
+/* about me */
+
+#about {
+    background-color: rgb(235, 250, 240);
+    padding: 35px;
+}
+
+#about h1 {
+    font-size: 2.5em;
+    margin: 10px 0 25px 0;
+}
+
+#aboutContent {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+}
+
+#aboutText {
+    flex: 2 1 60%;
+    padding: 10px;
+}
+
+#aboutText p {
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* Projects Section */
+
+#projects {
+    background-color: white;
+    padding: 35px;
+}
+
+#projects h2 {
+    font-size: 1.8em;
+}
+
+#projects p {
+    font-size: 1.1em;
+}
+
+#projects a {
+    display: block;
+    background-color: rgb(40, 125, 75);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+#projects a:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+/* mobile */
+
+@media screen and (max-width: 640px) {
+
+    #about {
+        padding: 20px;
+    }
+
+    #about h1 {
+        font-size: 2em;
+    }
+
+    #aboutContent {
+        flex-flow: column nowrap;
+    }
+
+    #aboutText {
+        padding: 10px;
+    }
+
+    #aboutText p {
+        font-size: 1em;
+    }
+
+    #projects {
+        padding: 20px;
+    }
+
+    #projects a {
+        width: 80%;
+        margin: 15px auto;
+    }
+}

@@ -1,0 +1,149 @@
+@charset "utf-8";
+
+/*
+   MoneyWise Saving and Investing Styles
+   Filename: saving.css
+*/
+
+/* s&i intro */
+
+#savingIntro {
+    background-color: rgb(235, 250, 240);
+    padding: 35px;
+}
+
+#savingIntro h1 {
+    font-size: 2.5em;
+}
+
+#savingIntro p {
+    font-size: 1.1em;
+    line-height: 1.6em;
+}
+
+/* s&i cards */
+
+#savingMethods {
+    padding: 30px;
+    background-color: white;
+}
+
+#savingMethods h1 {
+    font-size: 2em;
+}
+
+#savingCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#savingCards article {
+    background-color: rgb(225, 245, 235);
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    text-align: center;
+}
+
+#savingCards article h2 {
+    color: rgb(25, 90, 65);
+    font-size: 1.4em;
+}
+
+#savingCards article p {
+    font-size: 1em;
+}
+
+/* video */
+
+#compound {
+    background-color: rgb(245, 248, 250);
+    padding: 30px;
+    text-align: center;
+}
+
+#compound h1 {
+    font-size: 2em;
+}
+
+#compound p {
+    font-size: 1.1em;
+}
+
+#compound iframe {
+    display: block;
+    width: 75%;
+    margin: 25px auto;
+    border: none;
+}
+
+/* finckp link */
+
+#savingTips {
+    background-color: rgb(235, 250, 240);
+    padding: 30px;
+    text-align: center;
+}
+
+#savingTips h2 {
+    font-size: 1.8em;
+}
+
+#savingTips blockquote {
+    color: rgb(25, 90, 65);
+    font-size: 1.2em;
+    font-style: italic;
+    margin: 20px auto;
+}
+
+#savingTips a {
+    display: block;
+    background-color: rgb(40, 125, 75);
+    color: white;
+    padding: 15px;
+    width: 250px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#savingTips a:hover {
+    background-color: rgb(25, 90, 55);
+}
+
+/* mobile */
+
+@media screen and (max-width: 640px) {
+
+    #savingIntro {
+        padding: 20px;
+    }
+
+    #savingIntro h1 {
+        font-size: 2em;
+    }
+
+    #savingMethods {
+        padding: 15px;
+    }
+
+    #savingCards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #compound {
+        padding: 15px;
+    }
+
+    #compound iframe {
+        width: 100%;
+    }
+
+    #savingTips {
+        padding: 20px;
+    }
+
+    #savingTips a {
+        width: 80%;
+    }
+}

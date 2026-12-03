@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+    MoneyWise Financial Checkup Page
+    Filename: checkup.html
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="finance, budgeting, saving, investing">
+    <meta name="description" content="Review your financial habits with MoneyWise.">
+    <title>MoneyWise | Financial Checkup</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/checkup.css">
+</head>
+
+<body>
+
+    <header>
+        <div id="logo">
+            <h1>Money<span>Wise</span></h1>
+            <p>Learn &bull; Plan &bull; Build &bull; Succeed</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="budgeting.html">Budgeting</a></li>
+                <li><a href="saving.html">Saving &amp; Investing</a></li>
+                <li><a href="checkup.html">Financial Checkup</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="checkupIntro">
+        <h1>Financial Checkup</h1>
+
+        <p>Understanding your financial habits is an important part of managing money. This financial checkup can help you think about your spending, saving, and future financial goals.</p>
+
+        <p>Answer the questions below to reflect on your current financial situation and identify areas where you could improve.</p>
+    </section>
+
+    <section id="checkupForm">
+        <h1>Review Your Financial Habits</h1>
+
+        <form id="financialForm">
+
+            <fieldset>
+                <legend>Contact Information (Optional)</legend>
+
+                <p>Use fictional information for this demonstration.</p>
+
+                <label for="nameBox">Name:</label>
+                <input type="text" id="nameBox">
+
+                <label for="phoneBox">Phone Number:</label>
+                <input type="tel" id="phoneBox">
+
+                <label for="emailBox">Email:</label>
+                <input type="email" id="emailBox">
+            </fieldset>
+
+            <fieldset>
+                <legend>Budgeting Habits</legend>
+
+                <p>1. Do you currently follow a monthly budget?</p>
+
+                <label>
+                    <input type="radio" name="budget" value="yes" required>
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="budget" value="sometimes">
+                    Sometimes
+                </label>
+
+                <label>
+                    <input type="radio" name="budget" value="no">
+                    No
+                </label>
+
+                <p>2. How often do you track your spending?</p>
+
+                <label for="spending">Spending Frequency:</label>
+
+                <select id="spending" name="spending" required>
+                    <option value="">Select an option</option>
+                    <option value="daily">Daily</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="monthly">Monthly</option>
+                    <option value="never">Never</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Saving Habits</legend>
+
+                <p>3. Do you regularly set aside money for savings?</p>
+
+                <label>
+                    <input type="radio" name="saving" value="yes" required>
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="saving" value="sometimes">
+                    Sometimes
+                </label>
+
+                <label>
+                    <input type="radio" name="saving" value="no">
+                    No
+                </label>
+
+                <p>4. Do you have an emergency fund?</p>
+
+                <label>
+                    <input type="radio" name="emergency" value="yes" required>
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="emergency" value="building">
+                    I am building one
+                </label>
+
+                <label>
+                    <input type="radio" name="emergency" value="no">
+                    No
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Investing Knowledge</legend>
+
+                <p>5. How familiar are you with investing?</p>
+
+                <label for="investing">Investing Knowledge:</label>
+
+                <select id="investing" name="investing" required>
+                    <option value="">Select an option</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="some">Some Knowledge</option>
+                    <option value="experienced">Experienced</option>
+                </select>
+
+                <p>6. Do you understand that investments can lose value?</p>
+
+                <label>
+                    <input type="radio" name="risk" value="yes" required>
+                    Yes
+                </label>
+
+                <label>
+                    <input type="radio" name="risk" value="unsure">
+                    Not Sure
+                </label>
+
+                <label>
+                    <input type="radio" name="risk" value="no">
+                    No
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Financial Goals</legend>
+
+                <p>7. What is your main financial goal?</p>
+
+                <label for="goal">Choose a Goal:</label>
+
+                <select id="goal" name="goal" required>
+                    <option value="">Select an option</option>
+                    <option value="saving">Save More Money</option>
+                    <option value="budgeting">Improve Budgeting</option>
+                    <option value="debt">Reduce Debt</option>
+                    <option value="investing">Learn About Investing</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <p>8. Describe one financial habit you would like to improve.</p>
+
+                <label for="improvement">Your Financial Goal:</label>
+
+                <textarea id="improvement" name="improvement" rows="5" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Financial Improvement</legend>
+
+                <p>9. Which areas would you like to improve?</p>
+
+                <label>
+                    <input type="checkbox" name="habits" value="budgeting">
+                    Budgeting
+                </label>
+
+                <label>
+                    <input type="checkbox" name="habits" value="saving">
+                    Saving
+                </label>
+
+                <label>
+                    <input type="checkbox" name="habits" value="investing">
+                    Investing
+                </label>
+            </fieldset>
+
+            <div id="formButtons">
+                <button type="submit">Submit Checkup</button>
+                <button type="reset">Clear Answers</button>
+            </div>
+
+        </form>
+    </section>
+
+    <section id="checkupAdvice">
+        <h1>Ways to Improve Your Finances</h1>
+
+        <div id="adviceCards">
+
+            <article>
+                <h2>Create a Budget</h2>
+                <p>Tracking your income and expenses can help you understand where your money goes and make better spending decisions.</p>
+            </article>
+
+            <article>
+                <h2>Build Emergency Savings</h2>
+                <p>Setting aside money for unexpected expenses can help you prepare for financial emergencies.</p>
+            </article>
+
+            <article>
+                <h2>Plan for the Future</h2>
+                <p>Setting financial goals and learning about investing can help you prepare for major purchases and long-term needs.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="checkupEnd">
+        <h2>Continue Learning with MoneyWise</h2>
+
+        <p>Improving your financial habits takes time. Learning about budgeting, saving, and investing can help you make informed financial decisions.</p>
+
+        <a href="budgeting.html">Review Budgeting Basics</a>
+    </section>
+
+    <footer>
+        <div>
+            <h2>Money<span>Wise</span></h2>
+            <p>&copy; 2026 MoneyWise. All rights (totally) reserved.</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="budgeting.html">Budgeting</a></li>
+                <li><a href="saving.html">Saving &amp; Investing</a></li>
+                <li><a href="checkup.html">Financial Checkup</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
